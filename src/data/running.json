@@ -1,18 +1,18 @@
 {
   "updated": "2026-11-28",
   "source": "Strava",
-  "streakDays": 2424,
+  "streakDays": 2425,
   "streakStart": "2020-04-09",
-  "streakMiles": 21195,
+  "streakMiles": 21207,
   "restDays": 0,
-  "totalMiles": 25764,
-  "totalRuns": 3507,
-  "ytdMiles": 3444,
-  "ytdRuns": 335,
+  "totalMiles": 25775,
+  "totalRuns": 3508,
+  "ytdMiles": 3455,
+  "ytdRuns": 336,
   "lastRun": {
-    "date": "2026-11-27",
-    "name": "Kitchen break",
-    "miles": 10.2,
-    "pace": "7:41"
+    "date": "2026-11-28",
+    "name": "Lovely weather",
+    "miles": 11.6,
+    "pace": "7:26"
   }
 }
