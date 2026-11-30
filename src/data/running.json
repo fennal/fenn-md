@@ -1,18 +1,18 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "source": "Strava",
-  "streakDays": 2425,
+  "streakDays": 2426,
   "streakStart": "2020-04-09",
-  "streakMiles": 21207,
+  "streakMiles": 21215,
   "restDays": 0,
-  "totalMiles": 25775,
-  "totalRuns": 3508,
-  "ytdMiles": 3455,
-  "ytdRuns": 336,
+  "totalMiles": 25783,
+  "totalRuns": 3509,
+  "ytdMiles": 3463,
+  "ytdRuns": 337,
   "lastRun": {
-    "date": "2026-11-28",
-    "name": "Lovely weather",
-    "miles": 11.6,
-    "pace": "7:26"
+    "date": "2026-11-29",
+    "name": "Starting an ‘afternoon run’ with a headlamp 😒",
+    "miles": 8,
+    "pace": "7:53"
   }
 }
