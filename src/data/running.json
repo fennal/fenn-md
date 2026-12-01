@@ -1,18 +1,18 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "source": "Strava",
-  "streakDays": 2426,
+  "streakDays": 2427,
   "streakStart": "2020-04-09",
-  "streakMiles": 21215,
+  "streakMiles": 21224,
   "restDays": 0,
-  "totalMiles": 25783,
-  "totalRuns": 3509,
-  "ytdMiles": 3463,
-  "ytdRuns": 337,
+  "totalMiles": 25793,
+  "totalRuns": 3511,
+  "ytdMiles": 3473,
+  "ytdRuns": 339,
   "lastRun": {
-    "date": "2026-11-29",
-    "name": "Starting an ‘afternoon run’ with a headlamp 😒",
-    "miles": 8,
-    "pace": "7:53"
+    "date": "2026-11-30",
+    "name": "Monday Night 400 Club",
+    "miles": 5,
+    "pace": "6:21"
   }
 }
