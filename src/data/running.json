@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "source": "Strava",
-  "streakDays": 2427,
+  "streakDays": 2428,
   "streakStart": "2020-04-09",
-  "streakMiles": 21224,
+  "streakMiles": 21234,
   "restDays": 0,
-  "totalMiles": 25793,
-  "totalRuns": 3511,
-  "ytdMiles": 3473,
-  "ytdRuns": 339,
+  "totalMiles": 25803,
+  "totalRuns": 3512,
+  "ytdMiles": 3483,
+  "ytdRuns": 340,
   "lastRun": {
-    "date": "2026-11-30",
-    "name": "Monday Night 400 Club",
-    "miles": 5,
-    "pace": "6:21"
+    "date": "2026-12-01",
+    "name": "Stakeholder input",
+    "miles": 9.8,
+    "pace": "7:38"
   }
 }
