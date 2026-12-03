@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "source": "Strava",
-  "streakDays": 2428,
+  "streakDays": 2429,
   "streakStart": "2020-04-09",
-  "streakMiles": 21234,
+  "streakMiles": 21242,
   "restDays": 0,
-  "totalMiles": 25803,
-  "totalRuns": 3512,
-  "ytdMiles": 3483,
-  "ytdRuns": 340,
+  "totalMiles": 25811,
+  "totalRuns": 3513,
+  "ytdMiles": 3491,
+  "ytdRuns": 341,
   "lastRun": {
-    "date": "2026-12-01",
-    "name": "Stakeholder input",
-    "miles": 9.8,
-    "pace": "7:38"
+    "date": "2026-12-02",
+    "name": "Trust the process",
+    "miles": 8,
+    "pace": "7:39"
   }
 }
