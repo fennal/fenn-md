@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "source": "Strava",
-  "streakDays": 2430,
+  "streakDays": 2431,
   "streakStart": "2020-04-09",
-  "streakMiles": 21251,
+  "streakMiles": 21260,
   "restDays": 0,
-  "totalMiles": 25819,
-  "totalRuns": 3514,
-  "ytdMiles": 3499,
-  "ytdRuns": 342,
+  "totalMiles": 25829,
+  "totalRuns": 3515,
+  "ytdMiles": 3509,
+  "ytdRuns": 343,
   "lastRun": {
-    "date": "2026-12-03",
-    "name": "Hug Machine",
-    "miles": 8.6,
-    "pace": "7:49"
+    "date": "2026-12-04",
+    "name": "Introspection",
+    "miles": 9.7,
+    "pace": "7:32"
   }
 }
