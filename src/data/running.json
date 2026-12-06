@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "source": "Strava",
-  "streakDays": 2431,
+  "streakDays": 2432,
   "streakStart": "2020-04-09",
-  "streakMiles": 21260,
+  "streakMiles": 21268,
   "restDays": 0,
-  "totalMiles": 25829,
-  "totalRuns": 3515,
-  "ytdMiles": 3509,
-  "ytdRuns": 343,
+  "totalMiles": 25837,
+  "totalRuns": 3516,
+  "ytdMiles": 3517,
+  "ytdRuns": 344,
   "lastRun": {
-    "date": "2026-12-04",
-    "name": "Introspection",
-    "miles": 9.7,
-    "pace": "7:32"
+    "date": "2026-12-05",
+    "name": "Passed by a fox",
+    "miles": 8,
+    "pace": "7:44"
   }
 }
