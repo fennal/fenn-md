@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "source": "Strava",
-  "streakDays": 2432,
+  "streakDays": 2433,
   "streakStart": "2020-04-09",
-  "streakMiles": 21268,
+  "streakMiles": 21277,
   "restDays": 0,
-  "totalMiles": 25837,
-  "totalRuns": 3516,
-  "ytdMiles": 3517,
-  "ytdRuns": 344,
+  "totalMiles": 25846,
+  "totalRuns": 3517,
+  "ytdMiles": 3526,
+  "ytdRuns": 345,
   "lastRun": {
-    "date": "2026-12-05",
-    "name": "Passed by a fox",
-    "miles": 8,
-    "pace": "7:44"
+    "date": "2026-12-06",
+    "name": "Really didn’t want to run today",
+    "miles": 8.7,
+    "pace": "7:39"
   }
 }
