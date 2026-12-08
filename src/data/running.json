@@ -1,18 +1,18 @@
 {
   "updated": "2026-12-08",
   "source": "Strava",
-  "streakDays": 2434,
+  "streakDays": 2435,
   "streakStart": "2020-04-09",
-  "streakMiles": 21285,
+  "streakMiles": 21293,
   "restDays": 0,
-  "totalMiles": 25854,
-  "totalRuns": 3518,
-  "ytdMiles": 3534,
-  "ytdRuns": 346,
+  "totalMiles": 25862,
+  "totalRuns": 3519,
+  "ytdMiles": 3542,
+  "ytdRuns": 347,
   "lastRun": {
-    "date": "2026-12-07",
-    "name": "MNTC (Starbucks’ Revenge)",
-    "miles": 8.3,
-    "pace": "6:35"
+    "date": "2026-12-08",
+    "name": "El Niño",
+    "miles": 8,
+    "pace": "7:36"
   }
 }
