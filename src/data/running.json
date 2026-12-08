@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "source": "Strava",
-  "streakDays": 2433,
+  "streakDays": 2434,
   "streakStart": "2020-04-09",
-  "streakMiles": 21277,
+  "streakMiles": 21285,
   "restDays": 0,
-  "totalMiles": 25846,
-  "totalRuns": 3517,
-  "ytdMiles": 3526,
-  "ytdRuns": 345,
+  "totalMiles": 25854,
+  "totalRuns": 3518,
+  "ytdMiles": 3534,
+  "ytdRuns": 346,
   "lastRun": {
-    "date": "2026-12-06",
-    "name": "Really didn’t want to run today",
-    "miles": 8.7,
-    "pace": "7:39"
+    "date": "2026-12-07",
+    "name": "MNTC (Starbucks’ Revenge)",
+    "miles": 8.3,
+    "pace": "6:35"
   }
 }
