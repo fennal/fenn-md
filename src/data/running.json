@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "source": "Strava",
-  "streakDays": 2435,
+  "streakDays": 2436,
   "streakStart": "2020-04-09",
-  "streakMiles": 21293,
+  "streakMiles": 21300,
   "restDays": 0,
-  "totalMiles": 25862,
-  "totalRuns": 3519,
-  "ytdMiles": 3542,
-  "ytdRuns": 347,
+  "totalMiles": 25869,
+  "totalRuns": 3520,
+  "ytdMiles": 3549,
+  "ytdRuns": 348,
   "lastRun": {
-    "date": "2026-12-08",
-    "name": "El Niño",
-    "miles": 8,
-    "pace": "7:36"
+    "date": "2026-12-09",
+    "name": "Post-quantum run",
+    "miles": 7.1,
+    "pace": "6:55"
   }
 }
