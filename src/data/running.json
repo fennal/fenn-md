@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "source": "Strava",
-  "streakDays": 2436,
+  "streakDays": 2437,
   "streakStart": "2020-04-09",
-  "streakMiles": 21300,
+  "streakMiles": 21310,
   "restDays": 0,
-  "totalMiles": 25869,
-  "totalRuns": 3520,
-  "ytdMiles": 3549,
-  "ytdRuns": 348,
+  "totalMiles": 25879,
+  "totalRuns": 3521,
+  "ytdMiles": 3559,
+  "ytdRuns": 349,
   "lastRun": {
-    "date": "2026-12-09",
-    "name": "Post-quantum run",
-    "miles": 7.1,
-    "pace": "6:55"
+    "date": "2026-12-10",
+    "name": "Collecting Strava cards like Pokemon",
+    "miles": 9.8,
+    "pace": "7:33"
   }
 }
