@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "source": "Strava",
-  "streakDays": 2437,
+  "streakDays": 2438,
   "streakStart": "2020-04-09",
-  "streakMiles": 21310,
+  "streakMiles": 21320,
   "restDays": 0,
-  "totalMiles": 25879,
-  "totalRuns": 3521,
-  "ytdMiles": 3559,
-  "ytdRuns": 349,
+  "totalMiles": 25889,
+  "totalRuns": 3522,
+  "ytdMiles": 3569,
+  "ytdRuns": 350,
   "lastRun": {
-    "date": "2026-12-10",
-    "name": "Collecting Strava cards like Pokemon",
-    "miles": 9.8,
-    "pace": "7:33"
+    "date": "2026-12-11",
+    "name": "Nice feet",
+    "miles": 10,
+    "pace": "7:36"
   }
 }
