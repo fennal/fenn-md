@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "source": "Strava",
-  "streakDays": 2438,
+  "streakDays": 2439,
   "streakStart": "2020-04-09",
-  "streakMiles": 21320,
+  "streakMiles": 21330,
   "restDays": 0,
-  "totalMiles": 25889,
-  "totalRuns": 3522,
-  "ytdMiles": 3569,
-  "ytdRuns": 350,
+  "totalMiles": 25899,
+  "totalRuns": 3523,
+  "ytdMiles": 3579,
+  "ytdRuns": 351,
   "lastRun": {
-    "date": "2026-12-11",
-    "name": "Nice feet",
+    "date": "2026-12-12",
+    "name": "Friends flyby",
     "miles": 10,
-    "pace": "7:36"
+    "pace": "7:38"
   }
 }
