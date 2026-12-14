@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "source": "Strava",
-  "streakDays": 2439,
+  "streakDays": 2440,
   "streakStart": "2020-04-09",
-  "streakMiles": 21330,
+  "streakMiles": 21338,
   "restDays": 0,
-  "totalMiles": 25899,
-  "totalRuns": 3523,
-  "ytdMiles": 3579,
-  "ytdRuns": 351,
+  "totalMiles": 25907,
+  "totalRuns": 3524,
+  "ytdMiles": 3587,
+  "ytdRuns": 352,
   "lastRun": {
-    "date": "2026-12-12",
-    "name": "Friends flyby",
-    "miles": 10,
-    "pace": "7:38"
+    "date": "2026-12-13",
+    "name": "So dark so early",
+    "miles": 8,
+    "pace": "7:53"
   }
 }
