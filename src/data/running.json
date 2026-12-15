@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "source": "Strava",
-  "streakDays": 2440,
+  "streakDays": 2441,
   "streakStart": "2020-04-09",
-  "streakMiles": 21338,
+  "streakMiles": 21350,
   "restDays": 0,
-  "totalMiles": 25907,
-  "totalRuns": 3524,
-  "ytdMiles": 3587,
-  "ytdRuns": 352,
+  "totalMiles": 25919,
+  "totalRuns": 3525,
+  "ytdMiles": 3599,
+  "ytdRuns": 353,
   "lastRun": {
-    "date": "2026-12-13",
-    "name": "So dark so early",
-    "miles": 8,
-    "pace": "7:53"
+    "date": "2026-12-14",
+    "name": "Monday Night Ideal’s Club",
+    "miles": 12,
+    "pace": "7:08"
   }
 }
