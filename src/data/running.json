@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "source": "Strava",
-  "streakDays": 2441,
+  "streakDays": 2442,
   "streakStart": "2020-04-09",
-  "streakMiles": 21350,
+  "streakMiles": 21358,
   "restDays": 0,
-  "totalMiles": 25919,
-  "totalRuns": 3525,
-  "ytdMiles": 3599,
-  "ytdRuns": 353,
+  "totalMiles": 25927,
+  "totalRuns": 3526,
+  "ytdMiles": 3607,
+  "ytdRuns": 354,
   "lastRun": {
-    "date": "2026-12-14",
-    "name": "Monday Night Ideal’s Club",
-    "miles": 12,
-    "pace": "7:08"
+    "date": "2026-12-15",
+    "name": "Absolutely drenched",
+    "miles": 8,
+    "pace": "7:55"
   }
 }
