@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "source": "Strava",
-  "streakDays": 2442,
+  "streakDays": 2443,
   "streakStart": "2020-04-09",
-  "streakMiles": 21358,
+  "streakMiles": 21366,
   "restDays": 0,
-  "totalMiles": 25927,
-  "totalRuns": 3526,
-  "ytdMiles": 3607,
-  "ytdRuns": 354,
+  "totalMiles": 25935,
+  "totalRuns": 3527,
+  "ytdMiles": 3615,
+  "ytdRuns": 355,
   "lastRun": {
-    "date": "2026-12-15",
-    "name": "Absolutely drenched",
+    "date": "2026-12-16",
+    "name": "Too many meetings",
     "miles": 8,
-    "pace": "7:55"
+    "pace": "7:11"
   }
 }
