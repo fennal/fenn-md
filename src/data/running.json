@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "source": "Strava",
-  "streakDays": 2443,
+  "streakDays": 2444,
   "streakStart": "2020-04-09",
-  "streakMiles": 21366,
+  "streakMiles": 21376,
   "restDays": 0,
-  "totalMiles": 25935,
-  "totalRuns": 3527,
-  "ytdMiles": 3615,
-  "ytdRuns": 355,
+  "totalMiles": 25944,
+  "totalRuns": 3528,
+  "ytdMiles": 3624,
+  "ytdRuns": 356,
   "lastRun": {
-    "date": "2026-12-16",
-    "name": "Too many meetings",
-    "miles": 8,
-    "pace": "7:11"
+    "date": "2026-12-17",
+    "name": "Chamberlynne Christmas lights go pretty hard",
+    "miles": 9.4,
+    "pace": "7:48"
   }
 }
