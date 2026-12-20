@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "source": "Strava",
-  "streakDays": 2445,
+  "streakDays": 2446,
   "streakStart": "2020-04-09",
-  "streakMiles": 21384,
+  "streakMiles": 21396,
   "restDays": 0,
-  "totalMiles": 25952,
-  "totalRuns": 3529,
-  "ytdMiles": 3632,
-  "ytdRuns": 357,
+  "totalMiles": 25964,
+  "totalRuns": 3530,
+  "ytdMiles": 3644,
+  "ytdRuns": 358,
   "lastRun": {
-    "date": "2026-12-18",
-    "name": "Daily loop dose",
-    "miles": 8,
-    "pace": "7:43"
+    "date": "2026-12-19",
+    "name": "Maiden Voyage",
+    "miles": 11.8,
+    "pace": "7:27"
   }
 }
