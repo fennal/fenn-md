@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "source": "Strava",
-  "streakDays": 2446,
+  "streakDays": 2447,
   "streakStart": "2020-04-09",
-  "streakMiles": 21396,
+  "streakMiles": 21405,
   "restDays": 0,
-  "totalMiles": 25964,
-  "totalRuns": 3530,
-  "ytdMiles": 3644,
-  "ytdRuns": 358,
+  "totalMiles": 25973,
+  "totalRuns": 3531,
+  "ytdMiles": 3653,
+  "ytdRuns": 359,
   "lastRun": {
-    "date": "2026-12-19",
-    "name": "Maiden Voyage",
-    "miles": 11.8,
-    "pace": "7:27"
+    "date": "2026-12-20",
+    "name": "Durham Solstice",
+    "miles": 9,
+    "pace": "7:19"
   }
 }
