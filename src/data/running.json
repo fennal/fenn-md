@@ -1,18 +1,18 @@
 {
   "updated": "2026-12-22",
   "source": "Strava",
-  "streakDays": 2448,
+  "streakDays": 2449,
   "streakStart": "2020-04-09",
-  "streakMiles": 21416,
+  "streakMiles": 21425,
   "restDays": 0,
-  "totalMiles": 25985,
-  "totalRuns": 3532,
-  "ytdMiles": 3665,
-  "ytdRuns": 360,
+  "totalMiles": 25994,
+  "totalRuns": 3533,
+  "ytdMiles": 3674,
+  "ytdRuns": 361,
   "lastRun": {
-    "date": "2026-12-21",
-    "name": "Discussing Big Funeral",
-    "miles": 11.4,
-    "pace": "7:00"
+    "date": "2026-12-22",
+    "name": "Sigma male grindset",
+    "miles": 9,
+    "pace": "7:20"
   }
 }
