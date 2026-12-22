@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "source": "Strava",
-  "streakDays": 2447,
+  "streakDays": 2448,
   "streakStart": "2020-04-09",
-  "streakMiles": 21405,
+  "streakMiles": 21416,
   "restDays": 0,
-  "totalMiles": 25973,
-  "totalRuns": 3531,
-  "ytdMiles": 3653,
-  "ytdRuns": 359,
+  "totalMiles": 25985,
+  "totalRuns": 3532,
+  "ytdMiles": 3665,
+  "ytdRuns": 360,
   "lastRun": {
-    "date": "2026-12-20",
-    "name": "Durham Solstice",
-    "miles": 9,
-    "pace": "7:19"
+    "date": "2026-12-21",
+    "name": "Discussing Big Funeral",
+    "miles": 11.4,
+    "pace": "7:00"
   }
 }
