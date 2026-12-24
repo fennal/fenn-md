@@ -1,18 +1,18 @@
 {
   "updated": "2026-12-24",
   "source": "Strava",
-  "streakDays": 2450,
+  "streakDays": 2451,
   "streakStart": "2020-04-09",
-  "streakMiles": 21433,
+  "streakMiles": 21443,
   "restDays": 0,
-  "totalMiles": 26002,
-  "totalRuns": 3534,
-  "ytdMiles": 3682,
-  "ytdRuns": 362,
+  "totalMiles": 26012,
+  "totalRuns": 3535,
+  "ytdMiles": 3692,
+  "ytdRuns": 363,
   "lastRun": {
-    "date": "2026-12-23",
-    "name": "A solid drenching",
-    "miles": 8,
-    "pace": "7:48"
+    "date": "2026-12-24",
+    "name": "Avoided the rain!",
+    "miles": 10,
+    "pace": "7:26"
   }
 }
