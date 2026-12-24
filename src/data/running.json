@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "source": "Strava",
-  "streakDays": 2449,
+  "streakDays": 2450,
   "streakStart": "2020-04-09",
-  "streakMiles": 21425,
+  "streakMiles": 21433,
   "restDays": 0,
-  "totalMiles": 25994,
-  "totalRuns": 3533,
-  "ytdMiles": 3674,
-  "ytdRuns": 361,
+  "totalMiles": 26002,
+  "totalRuns": 3534,
+  "ytdMiles": 3682,
+  "ytdRuns": 362,
   "lastRun": {
-    "date": "2026-12-22",
-    "name": "Sigma male grindset",
-    "miles": 9,
-    "pace": "7:20"
+    "date": "2026-12-23",
+    "name": "A solid drenching",
+    "miles": 8,
+    "pace": "7:48"
   }
 }
