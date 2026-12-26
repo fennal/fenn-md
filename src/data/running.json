@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "source": "Strava",
-  "streakDays": 2451,
+  "streakDays": 2452,
   "streakStart": "2020-04-09",
-  "streakMiles": 21443,
+  "streakMiles": 21453,
   "restDays": 0,
-  "totalMiles": 26012,
-  "totalRuns": 3535,
-  "ytdMiles": 3692,
-  "ytdRuns": 363,
+  "totalMiles": 26022,
+  "totalRuns": 3536,
+  "ytdMiles": 3701,
+  "ytdRuns": 364,
   "lastRun": {
-    "date": "2026-12-24",
-    "name": "Avoided the rain!",
-    "miles": 10,
-    "pace": "7:26"
+    "date": "2026-12-25",
+    "name": "Christmas cheer",
+    "miles": 9.7,
+    "pace": "7:20"
   }
 }
