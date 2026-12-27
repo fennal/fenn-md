@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "source": "Strava",
-  "streakDays": 2452,
+  "streakDays": 2453,
   "streakStart": "2020-04-09",
-  "streakMiles": 21453,
+  "streakMiles": 21461,
   "restDays": 0,
-  "totalMiles": 26022,
-  "totalRuns": 3536,
-  "ytdMiles": 3701,
-  "ytdRuns": 364,
+  "totalMiles": 26030,
+  "totalRuns": 3537,
+  "ytdMiles": 3709,
+  "ytdRuns": 365,
   "lastRun": {
-    "date": "2026-12-25",
-    "name": "Christmas cheer",
-    "miles": 9.7,
-    "pace": "7:20"
+    "date": "2026-12-26",
+    "name": "Disease vector",
+    "miles": 8,
+    "pace": "7:40"
   }
 }
