@@ -1,18 +1,18 @@
 {
   "updated": "2026-12-27",
   "source": "Strava",
-  "streakDays": 2453,
+  "streakDays": 2454,
   "streakStart": "2020-04-09",
-  "streakMiles": 21461,
+  "streakMiles": 21471,
   "restDays": 0,
-  "totalMiles": 26030,
-  "totalRuns": 3537,
-  "ytdMiles": 3709,
-  "ytdRuns": 365,
+  "totalMiles": 26040,
+  "totalRuns": 3538,
+  "ytdMiles": 3720,
+  "ytdRuns": 366,
   "lastRun": {
-    "date": "2026-12-26",
-    "name": "Disease vector",
-    "miles": 8,
-    "pace": "7:40"
+    "date": "2026-12-27",
+    "name": "High dog to human ratio today",
+    "miles": 10.6,
+    "pace": "7:30"
   }
 }
