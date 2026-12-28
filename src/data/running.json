@@ -1,18 +1,18 @@
 {
   "updated": "2026-12-28",
   "source": "Strava",
-  "streakDays": 2454,
+  "streakDays": 2455,
   "streakStart": "2020-04-09",
-  "streakMiles": 21471,
+  "streakMiles": 21478,
   "restDays": 0,
-  "totalMiles": 26040,
-  "totalRuns": 3538,
-  "ytdMiles": 3720,
-  "ytdRuns": 366,
+  "totalMiles": 26047,
+  "totalRuns": 3539,
+  "ytdMiles": 3727,
+  "ytdRuns": 367,
   "lastRun": {
-    "date": "2026-12-27",
-    "name": "High dog to human ratio today",
-    "miles": 10.6,
-    "pace": "7:30"
+    "date": "2026-12-28",
+    "name": "Never gets old",
+    "miles": 7,
+    "pace": "6:56"
   }
 }
