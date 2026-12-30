@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "source": "Strava",
-  "streakDays": 2455,
+  "streakDays": 2456,
   "streakStart": "2020-04-09",
-  "streakMiles": 21478,
+  "streakMiles": 21486,
   "restDays": 0,
-  "totalMiles": 26047,
-  "totalRuns": 3539,
-  "ytdMiles": 3727,
-  "ytdRuns": 367,
+  "totalMiles": 26055,
+  "totalRuns": 3540,
+  "ytdMiles": 3735,
+  "ytdRuns": 368,
   "lastRun": {
-    "date": "2026-12-28",
-    "name": "Never gets old",
-    "miles": 7,
-    "pace": "6:56"
+    "date": "2026-12-29",
+    "name": "Chasing my tail",
+    "miles": 8,
+    "pace": "7:25"
   }
 }
