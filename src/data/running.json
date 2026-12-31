@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "source": "Strava",
-  "streakDays": 2456,
+  "streakDays": 2457,
   "streakStart": "2020-04-09",
-  "streakMiles": 21486,
+  "streakMiles": 21496,
   "restDays": 0,
-  "totalMiles": 26055,
-  "totalRuns": 3540,
-  "ytdMiles": 3735,
-  "ytdRuns": 368,
+  "totalMiles": 26064,
+  "totalRuns": 3541,
+  "ytdMiles": 3744,
+  "ytdRuns": 369,
   "lastRun": {
-    "date": "2026-12-29",
-    "name": "Chasing my tail",
-    "miles": 8,
+    "date": "2026-12-30",
+    "name": "Shout out to the woman wearing the exact same Umstead 100 shirt as me",
+    "miles": 9.3,
     "pace": "7:25"
   }
 }
