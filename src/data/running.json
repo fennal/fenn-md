@@ -1,18 +1,18 @@
 {
   "updated": "2026-12-31",
   "source": "Strava",
-  "streakDays": 2457,
+  "streakDays": 2458,
   "streakStart": "2020-04-09",
-  "streakMiles": 21496,
+  "streakMiles": 21503,
   "restDays": 0,
-  "totalMiles": 26064,
-  "totalRuns": 3541,
-  "ytdMiles": 3744,
-  "ytdRuns": 369,
+  "totalMiles": 26071,
+  "totalRuns": 3542,
+  "ytdMiles": 3751,
+  "ytdRuns": 370,
   "lastRun": {
-    "date": "2026-12-30",
-    "name": "Shout out to the woman wearing the exact same Umstead 100 shirt as me",
-    "miles": 9.3,
-    "pace": "7:25"
+    "date": "2026-12-31",
+    "name": "Quick Third Fork",
+    "miles": 7,
+    "pace": "6:52"
   }
 }
