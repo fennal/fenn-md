@@ -1,18 +1,18 @@
 {
   "updated": "2027-01-01",
   "source": "Strava",
-  "streakDays": 2458,
+  "streakDays": 2459,
   "streakStart": "2020-04-09",
-  "streakMiles": 21503,
+  "streakMiles": 21513,
   "restDays": 0,
-  "totalMiles": 26071,
-  "totalRuns": 3542,
-  "ytdMiles": 0,
-  "ytdRuns": 0,
+  "totalMiles": 26081,
+  "totalRuns": 3543,
+  "ytdMiles": 10,
+  "ytdRuns": 1,
   "lastRun": {
-    "date": "2026-12-31",
-    "name": "Quick Third Fork",
-    "miles": 7,
-    "pace": "6:52"
+    "date": "2027-01-01",
+    "name": "New Year, Same Old Run",
+    "miles": 10,
+    "pace": "7:13"
   }
 }
